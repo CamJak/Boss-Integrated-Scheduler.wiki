@@ -20,6 +20,14 @@ Additionally:
 
 ## TypeScript
 
+Our npm create sveletkit application automatically set up an npm command for us to run
+to format our code in the front end application. It's as simple as typing the following when in
+the App directory.
+
+```bash
+npm run format
+```
+
 Using prettier and eslint should result in fine TypeScript code, but the ideas are as follows:
 
 - 2 space indent (industry standard)
