@@ -26,6 +26,7 @@ the App directory.
 
 ```bash
 npm run format
+npm run lint
 ```
 
 Using prettier and eslint should result in fine TypeScript code, but the ideas are as follows:
